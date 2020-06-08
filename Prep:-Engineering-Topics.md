@@ -1,4 +1,4 @@
-# Code Fellows 401.js 2020.06.07
+# Reading Notes - Code Fellows 401.js 2020.06.07
 
 ## Article: [How to Solve Programming Problems](https://simpleprogrammer.com/solving-problems-breaking-it-down/)
 
